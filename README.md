@@ -14,6 +14,10 @@ LINwalker treats LIN codes as ordered, multi-resolution descriptors rather than 
 
 The package was developed and tested using Campylobacter jejuni / coli cgMLST data, but is applicable to any organism with LIN annotations.
 
+## Start here
+
+For a first look, read [What it does](#what-it-does). Use the [worked walkthrough](#quickstart-generic-pubmlst-campylobacter-walkthrough) to find setup and examples, then consult the [output structure](#output-structure-stable) when interpreting a run.
+
 ## What it does
 
 LINwalker provides six core analyses:
